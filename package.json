@@ -52,7 +52,7 @@
     "prettier": "3.4.2"
   },
   "engines": {
-    "node": "20.17.0"
+    "node": "24.24.0"
   },
   "config": {
     "commitizen": {
